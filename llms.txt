@@ -1,0 +1,49 @@
+# Marlow
+
+> Demo project: Marlow, a fictional private skin and aesthetic clinic in Bristol. Skin, laser, injectables, recovery and body contouring, with a written plan before every treatment.
+
+## About
+
+Private skin and aesthetic clinic in Bristol: skin consultations, laser, injectables, recovery treatments and non-surgical body contouring. Demo project, fictional clinic.
+
+- Location: 14 Orchard Row, Bristol, United Kingdom
+- Area served: Bristol, South West England
+- Price range: ££
+
+## Services and prices
+
+- Skin consultation and facials: A proper look at your skin, then a plan you can follow at home. — from 60 GBP
+- Laser treatments: Resurfacing, pigmentation and hair reduction, done by trained clinicians. — from 60 GBP
+- Injectables: Botulinum treatment and dermal fillers, started small and reviewed. — from 190 GBP
+- Recovery, PRP and skin boosters: Support for skin before and after other treatments. — from 95 GBP
+- Body contouring, non-surgical: Radiofrequency courses for firmness, planned as a course not a one-off. — from 180 GBP
+
+## Contact
+
+- Email: hello@marlowclinic.example
+- Phone: +44 117 496 0182
+- Address: 14 Orchard Row, Bristol, United Kingdom
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/marlow/): Marlow Skin & Aesthetic Clinic in Bristol
+- [Body contouring, non-surgical in Bristol | Marlow](https://souwerop-lab.github.io/marlow/body.html)
+- [Book a visit | Marlow Skin & Aesthetic Clinic](https://souwerop-lab.github.io/marlow/book.html)
+- [Contact | Marlow Skin & Aesthetic Clinic](https://souwerop-lab.github.io/marlow/contact.html)
+- [Doctors and clinicians | Marlow](https://souwerop-lab.github.io/marlow/doctors.html)
+- [Injectables in Bristol | Marlow](https://souwerop-lab.github.io/marlow/injectables.html)
+- [Laser treatments in Bristol | Marlow](https://souwerop-lab.github.io/marlow/laser.html)
+- [Prices | Marlow Skin & Aesthetic Clinic](https://souwerop-lab.github.io/marlow/prices.html)
+- [Privacy policy | Marlow](https://souwerop-lab.github.io/marlow/privacy.html)
+- [Recovery, PRP and skin boosters in Bristol | Marlow](https://souwerop-lab.github.io/marlow/recovery.html)
+- [Treatments | Marlow Skin & Aesthetic Clinic](https://souwerop-lab.github.io/marlow/services.html)
+- [Skin consultation and facials in Bristol | Marlow](https://souwerop-lab.github.io/marlow/skin.html)
+
+## FAQ
+
+- Do I need a consultation first? Yes. Every new patient starts with a 30-minute consultation, credited to your first treatment if you book within 30 days.
+- Can I book a treatment without one? Not for laser or injectables. Facials can be booked directly once we have your skin history.
+- Where do I find prices? On the prices page. Every treatment shows a starting price, and the written plan shows the exact one.
+- Does it hurt? Most treatments feel like warmth, a snap or mild stinging. Numbing cream is available, and each treatment page says what to expect.
+- How long until I see a difference? It depends on the treatment. Each page gives typical timing, and results vary between people.
+- What if I change my mind? You can cancel up to 24 hours before without charge.
